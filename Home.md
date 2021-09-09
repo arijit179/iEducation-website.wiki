@@ -1,0 +1,2 @@
+Welcome to the iEducation-website wiki!
+Hi there , this is an online education website and it is a platform for those students or teachers who want to learn. So hurry up and visit our site to learn from us!!!
